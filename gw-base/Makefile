@@ -1,6 +1,6 @@
 # $NetBSD$
 
-DISTNAME=	gw-base-3.13
+DISTNAME=	gw-base-3.14
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
 
@@ -17,7 +17,7 @@ DEPENDS+=	zsh>=5.8:../../shells/zsh
 DEPENDS+=	sudo>=1.9.17:../../security/sudo
 
 DEPENDS+=	mosh>=1.3.2:../../net/mosh
-DEPENDS+=	rsync>=3.2.3:../../net/rsync
+DEPENDS+=	rrsync>=3.5.0:../../net/rrsync
 DEPENDS+=	socat>=1.7.4.4:../../net/socat
 
 DEPENDS+=	pkg_alternatives>=1.7:../../pkgtools/pkg_alternatives
