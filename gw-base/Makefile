@@ -1,6 +1,6 @@
 # $NetBSD$
 
-DISTNAME=	gw-base-3.14
+DISTNAME=	gw-base-3.15
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
 
@@ -75,9 +75,6 @@ DEPENDS+=	xfr>=0.9.4:../../net/xfr
 
 # Mainly for py-postfix-mta-sts-resolver
 DEPENDS+=	daemond>=1.0:../../sysutils/daemond
-
-# Post Quantum Cryptography
-DEPENDS+=	oqs-provider>=0.8:../../security/oqs-provider
 
 # PACKAGE MANAGEMENT
 DEPENDS+=	pkgin>=21.10.1:../../pkgtools/pkgin
