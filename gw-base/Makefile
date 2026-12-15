@@ -1,6 +1,6 @@
 # $NetBSD$
 
-DISTNAME=	gw-base-3.15
+DISTNAME=	gw-base-3.16
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
 
@@ -69,6 +69,7 @@ DEPENDS+=	mtr>=0.93:../../net/mtr
 DEPENDS+=	netname>=2.2:../../net/netname
 DEPENDS+=	osname>=2.0:../../sysutils/osname
 #DEPENDS+=	remind>=3.2:../../time/remind
+DEPENDS+=	rust-petname>=3.2:../../misc/rust-petname
 #DEPENDS+=	tcptraceroute6>=1.0:../../net/tcptraceroute6
 DEPENDS+=	watch>=3.2.6:../../misc/watch
 DEPENDS+=	xfr>=0.9.4:../../net/xfr
