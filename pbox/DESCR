@@ -1,0 +1,7 @@
+pbox gives each user chroot sandboxes of their own for building
+pkgsrc packages on NetBSD. A sandbox holds a NetBSD release, a
+read-only pkgsrc tree, and package and work directories that belong
+to the user. Sandboxes are rootless by default: packages are built
+and installed without root, and there is no way to become root
+inside. Members of a privileged group can ask for a sandbox in
+which su gives root.

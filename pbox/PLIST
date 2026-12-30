@@ -1,0 +1,18 @@
+@comment $NetBSD$
+bin/pbox
+libexec/pbox/inside/bin/pbox-exit
+libexec/pbox/inside/bin/pbox-login
+libexec/pbox/inside/bin/pbox-pkg-add
+libexec/pbox/inside/bin/pbox-prep
+libexec/pbox/inside/bin/pbox-su
+libexec/pbox/inside/mk/pbox.mk
+libexec/pbox/inside/mk/pkg-summary.mk
+libexec/pbox/pbox-etc
+libexec/pbox/pbox-helper
+libexec/pbox/pbox-sandbox.subr
+libexec/pbox/pbox.subr
+man/man1/pbox.1
+man/man5/pbox.conf.5
+man/man8/pbox-helper.8
+share/examples/pbox/pbox.conf.example
+share/examples/pbox/sudoers.example

@@ -1,6 +1,6 @@
 # $NetBSD$
 
-DISTNAME=	gw-dev-2.8
+DISTNAME=	gw-dev-2.9
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
 
@@ -19,6 +19,7 @@ DEPENDS+=	digest>=20190127:../../pkgtools/digest
 DEPENDS+=	gettext-m4>=0.21:../../devel/gettext-m4
 DEPENDS+=	libkver>=0.7.2:../../pkgtools/libkver
 DEPENDS+=	lintpkgsrc>=4.96:../../pkgtools/lintpkgsrc
+DEPENDS+=	pbox>=0.1:../../zz/pbox
 DEPENDS+=	pkgdiff>=1.9:../../pkgtools/pkgdiff
 DEPENDS+=	pkglint>=20.3.1:../../pkgtools/pkglint
 #DEPENDS+=	${PYPKGPREFIX}-pipenv>=2023.9.1:../../devel/py-pipenv

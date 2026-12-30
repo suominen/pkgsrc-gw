@@ -1,0 +1,5 @@
+$NetBSD$
+
+BLAKE2s (pbox-0.1.tar.gz) = 067b346ea8311fdbfad0281b6fa2ab11b94f935c9498bb3fb3d3d7d0d14c56d3
+SHA512 (pbox-0.1.tar.gz) = a2b9939b423f0a173a2d00883e7b89bfeb800ee45215e54fdaf8e03ee446e6cdb571a92854260e4c7a1ed1bf54ccef8035e190be006f0dcc82481cea8a7f23ee
+Size (pbox-0.1.tar.gz) = 90108 bytes
